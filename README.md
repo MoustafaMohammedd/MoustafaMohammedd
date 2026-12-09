@@ -10,7 +10,7 @@
 - 🌱 Currently a **Native AI Developer Trainee** at ITI, focusing on **RAG, system design** and **agentic AI**
 - 💬 Ask me about **LLMs, RAG, Computer Vision, NLP and Deep Learning**
 - 📫 Reach me at [**mostafaelkazaz149@gmail.com**](mailto:mostafaelkazaz149@gmail.com) or on [**WhatsApp**](https://wa.me/201025823935)
-- 📄 Read my [**resume**]([[https://drive.google.com/file/d/1_M59umlzpywSCcmxHmNvZpaB9om-_zRZ/view?usp=sharing])
+- 📄 Read my [**resume**](https://drive.google.com/file/d/19CI0o8nYDHkogiNdLLFgFIuCg4RDy2rB/view?usp=drivesdk)
 
 ---
 
