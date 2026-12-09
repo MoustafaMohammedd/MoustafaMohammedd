@@ -1,4 +1,4 @@
-<img align="right" alt="Coding" width="400" src="https://i.pinimg.com/originals/ee/ed/e2/eeede229147eb053fe863ef1cc7faf0b.gif" />
+<img align="right" alt="Coding" width="600" src="https://i.pinimg.com/originals/ee/ed/e2/eeede229147eb053fe863ef1cc7faf0b.gif" />
 
 <h1 align="center">Hi 👋, I'm Mostafa Mohamed Mostafa</h1>
 <h3 align="center">AI Engineer</h3>
@@ -112,4 +112,3 @@
 
 ---
 
-<p><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MoustafaMohammedd&theme=default" alt="Top languages" /></p>
