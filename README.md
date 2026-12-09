@@ -112,4 +112,4 @@
 
 ---
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=moustafamohammedd&show_icons=true&locale=en&layout=compact" alt="moustafamohammedd" /></p>
+<p><img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=MoustafaMohammedd&theme=default" alt="Top languages" /></p>
